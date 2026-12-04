@@ -62,6 +62,8 @@ rm -rf $RPM_BUILD_ROOT
 Summary: FMI Tron library development files
 Provides: %{SPECNAME}-devel
 Requires: %{SPECNAME} = %{version}-%{release}
+Requires: geos313-devel
+Requires: %{smartmet_boost}-devel
 BuildRequires: %{smartmet_boost}-devel
 BuildRequires: gcc-c++
 %if %{defined el7}
